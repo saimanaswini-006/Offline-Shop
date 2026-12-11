@@ -1,0 +1,1 @@
+"""Offline shop package."""
